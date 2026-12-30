@@ -8,9 +8,7 @@
 НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГОРЕБЯТА!!!
 DJN "NJ YBXTUВ ВОТ ЭТО НИЧЕГО СЕЬЕ!!!
 <p align="center">
-  <img src="spongebobbluenothing.gif" width="250" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="whats-that-yondu.gif" width="250" />
+  <img src="spongebobbluenothing.gif" width="400" />
 </p>
 
 <!--
