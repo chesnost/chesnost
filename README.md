@@ -7,6 +7,11 @@
 НИЧЕГО НИЧЕГО НИЧЕГО . НИЧЕГО
 НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГОРЕБЯТА!!!
 DJN "NJ YBXTUВ ВОТ ЭТО НИЧЕГО СЕЬЕ!!!
+<p align="center">
+  <img src="spongebobbluenothing.mp4" width="250" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="whats-that-yondu.mp4" width="250" />
+</p>
 
 <!--
 **chesnost/chesnost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
