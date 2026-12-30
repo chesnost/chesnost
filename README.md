@@ -7,7 +7,9 @@
 НИЧЕГО НИЧЕГО НИЧЕГО . НИЧЕГО
 НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГО НИЧЕГОРЕБЯТА!!!
 DJN "NJ YBXTUВ ВОТ ЭТО НИЧЕГО СЕЬЕ!!!
-.
+
+<br>
+
 <p align="center">
   <img src="spongebobbluenothing.gif" width="400" />
 </p>
